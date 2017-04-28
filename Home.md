@@ -4,7 +4,7 @@ Welcome to the Pygame_Sprite_Manager wiki!
 ## class spriteM
 
 * __init__
-self, path_(chemin de l'image stockée)_, x=0, y=0 _(x,y -> coordonées de render de l'image stockée)_
+<span style="color:blue">self</span>, path_(chemin de l'image stockée)_, x=0, y=0 _(x,y -> coordonées de render de l'image stockée)_
 * load
 self, path _(chemin de l'image stockée)_, x="none", y="none" _(x,y -> coordonées de render de l'image stockée)_
 * frames
