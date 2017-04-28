@@ -54,3 +54,5 @@ frame rendu
 *** -render
 **** self
 **** x="none", y="none"
+**** repeat="repeat"
+**** rot=0
